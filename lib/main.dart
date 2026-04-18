@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';   // ← ESTE IMPORT FALTABA
+import 'package:flutter_localizations/flutter_localizations.dart'; // ← ESTE IMPORT FALTABA
 import 'vista/home_screen.dart';
 
 void main() {
@@ -14,10 +14,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'Calculadora de Calidad del Aire',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        primarySwatch: Colors.blue,
-        useMaterial3: true,
-      ),
+      theme: ThemeData(primarySwatch: Colors.blue, useMaterial3: true),
       // ✅ Localizaciones en español (Colombia)
       localizationsDelegates: const [
         GlobalMaterialLocalizations.delegate,
@@ -26,8 +23,8 @@ class MyApp extends StatelessWidget {
       ],
       supportedLocales: const [
         Locale('es', 'CO'), // Español Colombia
-        Locale('es'),        // Español general
-        Locale('en'),        // Inglés como respaldo
+        Locale('es'), // Español general
+        Locale('en'), // Inglés como respaldo
       ],
       home: const HomeScreen(),
     );
